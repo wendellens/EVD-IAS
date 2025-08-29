@@ -1,1 +1,1 @@
-https://github.com/wendellens/EVD-IAS.git
+wendellens.github.io/EVD-IAS.git
